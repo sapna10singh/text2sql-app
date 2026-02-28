@@ -14,7 +14,7 @@ Built with **Streamlit**, **Google Gemini AI**, and **SQLite**.
 
 1. Clone this repo
 ```
-   git clone https://github.com/YOUR_USERNAME/text-to-sql-ai.git
+   git clone https://github.com/sapna10singh/text2sql-app.git
    cd text-to-sql-ai
 ```
 
